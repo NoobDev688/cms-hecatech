@@ -1,0 +1,18 @@
+<svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="30" cy="30" r="30" fill="#10B981"/>
+  
+  <!-- H letter -->
+  <rect x="12" y="15" width="4" height="30" fill="white"/>
+  <rect x="12" y="27" width="12" height="4" fill="white"/>
+  <rect x="20" y="15" width="4" height="30" fill="white"/>
+  
+  <!-- E letter -->
+  <rect x="28" y="15" width="4" height="30" fill="white"/>
+  <rect x="28" y="15" width="12" height="4" fill="white"/>
+  <rect x="28" y="27" width="8" height="4" fill="white"/>
+  <rect x="28" y="41" width="12" height="4" fill="white"/>
+  
+  <!-- C letter -->
+  <path d="M44 15 L44 45 L48 45 L48 15 L44 15 Z M44 15 L36 15 L36 19 L44 19 L44 15 Z M44 41 L36 41 L36 45 L44 45 L44 41 Z" fill="white"/>
+</svg>
